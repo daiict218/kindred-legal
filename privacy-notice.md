@@ -63,6 +63,13 @@ We only collect data we actually need to run the app. Today, that means:
 -   Activities you tell Ask Kindred a person did (for example a run, a walk, yoga, a gym workout), each as its own entry: what it was, when, and, if you said them, how long, how far and a few words about it (for example "felt easy").
 -   Who logged them and when. Only the caregiver who logged an entry can delete it (ask Kindred to remove it).
 
+**Soft challenges, if you join them**
+
+-   Your level (7 to 75 days), your day, points, streak and total days, the time you chose for the daily check-in reminder, and the day you joined.
+-   Each day's check-in: your Yes or No to each of that level's habits (for example "workout 30 minutes", "no outside sugar"), and whether the day counted, used a point or started the level again. A day with no check-in is recorded as missed.
+-   Who invited you or whom you invited, and for an invite by link, the WhatsApp number it was sent to until the link is used or expires (then deleted within an hour).
+-   Nothing here is about the people you look after, and a challenge invite never gives anyone access to records.
+
 **Documents a clinic sends you, and check-up reminders**
 
 -   A clinic that uses Kindred can send you a prescription or report: its staff take a photo, enter your mobile number and a follow-up (for example "cleaning in 6 months"), and confirm that you agreed (sending it is that confirmation). Kindred keeps the file and your number until you open the link, or for 30 days; if the clinic set a follow-up, until 7 days after the follow-up date if that is later. Your number is used only to send you that message and one reminder when the follow-up is due (after you open the link, that number comes from the clinic's patient list, below); it is not added to any account.
@@ -129,6 +136,7 @@ We only collect data we actually need to run the app. Today, that means:
 | Health-record data | To store records on your behalf and show them back to you and the caregivers you authorise. |
 | Vital readings | To track day-to-day measurements, show trends to caregivers, and alert co-caregivers when a reading crosses a threshold the family has set. |
 | Symptoms | To keep a diary of how a person felt for the next doctor visit (it is shown in the visit brief) and to answer questions about it in Ask Kindred. When chest pain or breathlessness is logged, the app shows a fixed message to call 112 or go to a hospital: a set rule, not a diagnosis. |
+| Soft challenges | To run the challenge you joined: count your days and points, remind you to check in, and show the leaderboard to the people in your challenge (first name, level, days and points only). Ask Kindred can read your own progress to answer you; others on your leaderboard go to the AI without names. |
 | Activities | To keep a history of what a person did for their health, so Ask Kindred can answer questions such as "when did I run this month?" or "how much yoga this week?". |
 | Documents from a clinic | To deliver a document your clinic sent you, and to set the follow-up it asked for. |
 | Check-up reminders | To tell you, and the others who look after that person, when a check-up is due. |
@@ -168,6 +176,7 @@ You can withdraw consent at any time — see [Your rights](#your-rights). Withdr
 | Patient records you uploaded | Until you delete the record, or delete your account. A deleted record is hidden at once and erased 24 hours later, file first (you or another caregiver of that person can undo until then). Deleting a person hides and then erases all of their records the same way. |
 | Vital readings you logged | Until the person they belong to is deleted, or you delete your account (if no one else looks after that person). Erased 24 hours after the request, like records. |
 | Symptoms you logged | Until you delete the entry (erased at once), the person they belong to is deleted, or you delete your account (if no one else looks after that person). Erased like vital readings. |
+| Soft challenges | Until you leave the challenge (erased at once) or delete your account. An invite number: until the link is used or expires. |
 | Caregiver invites and acceptance records | Until you remove the caregiver, or delete your account. Consent attestations linked to these events are retained for 3 years after the share ends, as a privacy / DPDPA audit trail. |
 | AI readings and the test results taken from them | As long as the record they came from. Deleting the record deletes them. |
 | WhatsApp link (your number ↔ your account) | Until you send **STOP**, or until 90 days pass with no message from you, or you delete your account. |
@@ -430,4 +439,5 @@ To keep the notice honest and avoid commitments Kindred can’t yet keep:
 -   v1.1, edit _(2026-11-15, shout-outs)_: reading notifications name who measured and carry a Thank button; the thank-you goes only to that person; who thanked whom is kept with the reading; the Sunday summary counts who measured or was active (§2). Data about the family's own actions, shown only to the family, so nobody is asked to agree again.
 -   v1.1, edit _(2026-11-16)_: WhatsApp reminders start on for every linked number (§13), including numbers linked before today; off in Profile or with **STOP**. Same reminders the person set, the same names, checks and counts with no values, through the same processor (Meta), so nobody is asked to agree again.
 -   v1.1, edit _(2026-11-28)_: invites go by WhatsApp number (§2, §7); the number is kept with the join link until it is used or expires; "This is me" for everyone, with the record's creator confirming when the number does not match; a person's own card is merged into the record they claim (§7). Same purpose (sharing a family member's records), the number is deleted once used, and nothing new is sent to anyone else, so nobody is asked to agree again.
+-   v1.1, edit _(2026-11-28, challenges)_: Soft challenges (§2, §3, §6): only for people who join one; your own check-ins and points, shown to the people in your challenge by first name; no health records involved and no access given. Only people who choose to join are affected, so nobody is asked to agree again.
 -   v1.0 → v1.1, v1.2 …: any further changes; communicated via email + in-app prompt.
