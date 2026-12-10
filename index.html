@@ -133,7 +133,7 @@
 <body>
   <div class="content">
 <h1 id="kindred-privacy-notice" tabindex="-1">Kindred — Privacy Notice</h1>
-<p><strong>Status:</strong> v1.1 · <em>Kindred is published on Google Play by Forge Consultancy.</em> <strong>Last updated:</strong> 2026-12-05</p>
+<p><strong>Status:</strong> v1.1 · <em>Kindred is published on Google Play by Forge Consultancy.</em> <strong>Last updated:</strong> 2026-12-09</p>
 <hr>
 <h2 id="in-short-the-30-second-version" tabindex="-1">In short — the 30-second version</h2>
 <ul>
@@ -477,6 +477,7 @@
 <li><strong>Clinics that use Kindred</strong> are not given your data. A clinic sees only what it sent: its own patient list (the numbers it sent to and any names its staff added), whether each of its links was opened, and totals: how many of its documents were opened, how many of its reminders are waiting, and how many people it sent a new document to after Kindred reminded them (“came back after a reminder”). It never sees your account, your records, or whose records you added its document to. Kindred never sends you to a clinic’s own WhatsApp.</li>
 <li><strong>Oracle Cloud Infrastructure (India)</strong> — for hosting the backend service and the database, in their Mumbai region.</li>
 <li><strong>Amazon Web Services India</strong> — for hosting uploaded record files in their Mumbai region, once files move to S3 (see <a href="#storage-location">Where your data is stored</a>).</li>
+<li><strong>Another AI app you connect yourself</strong> (for example Claude or ChatGPT) — only if you tap <strong>Allow</strong> on Kindred’s page. It can read your family’s health records, without names, to answer you there (see <a href="#ai-apps">Other AI apps you connect</a>).</li>
 <li><strong>OpenRouter, Inc. and the AI model provider it routes each request to</strong> — only if you said yes to AI reading, to read reports (see <a href="#ai">AI reading of reports</a>). They receive report text with names, phone numbers, email addresses and ID numbers removed, plus the patient’s age and sex. For photos and scanned PDFs, they receive the image itself, which can show personal details printed on it. Our production setting sends reports only to providers that promise not to keep or train on them. The same providers answer questions you ask Kindred and write visit-brief summaries (see <a href="#ask">Asking Kindred and visit briefs</a>), and turn a voice note you send on WhatsApp into text (they receive the recording itself, as it is; see <a href="#whatsapp">Using Kindred on WhatsApp</a>).</li>
 <li><strong>TypeSafe (Jev)</strong> — to match printed test names (e.g. “S. Creat”) to standard tests. It receives test names and units only. During the testing stage, it also receives the first lines of a report sent on WhatsApp (which include the printed patient name, age and sex) to work out which family member the report is for.</li>
 <li><strong>GitHub, Inc.</strong> — only if you connect a GitHub repository (see <a href="#connected">Health files kept on GitHub</a>). Your files stay on GitHub under GitHub’s own terms; Kindred fetches them to read them, and when you open one. GitHub learns which of your files Kindred read.</li>
@@ -565,6 +566,14 @@
 <li><strong>Who is told.</strong> Reports read from GitHub do not send notifications to your family.</li>
 <li><strong>Disconnecting.</strong> <strong>Disconnect GitHub</strong> in Profile (or uninstalling the app on GitHub) stops all reading, removes the app from your GitHub account, and deletes the reports Kindred read from GitHub after 24 hours. Notebook lines stay; you can delete them in <strong>What Kindred remembers</strong>. Your files on GitHub are not touched.</li>
 <li><strong>Other people’s files.</strong> A repository can hold reports about people other than you. Connect only folders about people you look after and who would expect you to keep their reports in Kindred, as for an upload.</li>
+</ul>
+<h3 id="ai-apps" tabindex="-1">Other AI apps you connect</h3>
+<ul>
+<li><strong>Only if you connect it.</strong> You can add Kindred to another AI app you use, such as Claude or ChatGPT. That app sends you to a Kindred page, where you sign in and tap <strong>Allow</strong>. The page names the app and the website it returns to. Nothing is shared before you tap <strong>Allow</strong>.</li>
+<li><strong>What that app can do.</strong> It can read your family’s reports and their results, home readings, symptoms, activities and reminders, to answer your questions there. It can only read: it cannot save, change, delete or send anything in Kindred. It sees people as “Mother”, “Father” and so on, never their names. People who keep AI reading off for their own records are not read.</li>
+<li><strong>Who decides what happens next.</strong> What you read in that app is then held by the company that runs it, under its own privacy policy, not this notice. Kindred does not control what it keeps. Connect only an app you trust with your family’s health information.</li>
+<li><strong>Stopping it.</strong> <strong>Sign out everywhere</strong> in Profile, or turning AI reading off, stops the app at once. The connection also ends by itself after 30 days; the app must ask you again.</li>
+<li><strong>Turning it on needs AI reading.</strong> The connection works only while AI reading is on for your account.</li>
 </ul>
 <h2 id="whatsapp" tabindex="-1">13. Using Kindred on WhatsApp</h2>
 <ul>
@@ -720,6 +729,7 @@
 <li>v1.1, edit <em>(2026-11-29, GitHub)</em>: health files kept on GitHub (In short, §5, §7, #connected): only for people who connect a repository; Kindred reads matched folders in place with the same report reader and AI provider, keeps only what it reads, and fetches a file from GitHub when it is opened; GitHub is named as a processor. Only people who choose to connect are affected, and connecting is the choice, so nobody is asked to agree again.</li>
 <li>v1.1, edit <em>(2026-12-05, Sunday message)</em>: the Sunday summary comes every week, a quiet week too (counts and the month of the last test, §13); one start message on WhatsApp for someone who has added nothing yet (§3, §13), at most 3 Sundays, with <strong>Stop promotions</strong>. The start message is a new purpose, so it goes only to people who agree to the notice on or after this date; nobody who agreed earlier gets it on WhatsApp, so nobody is asked to agree again.</li>
 <li>v1.1, edit <em>(2026-11-30, share my progress)</em>: a picture and a personal join link for Soft challenges (§3, §6). Nothing is shared until the person taps WhatsApp or Instagram; people invited by name are not shown to people who join by the link; no health records. Only people who choose to share are affected, so nobody is asked to agree again.</li>
+<li>v1.1, edit <em>(2026-12-09, other AI apps)</em>: you can connect Kindred to another AI app such as Claude or ChatGPT (§7, #ai-apps). It reads without names, cannot write, and needs your <strong>Allow</strong> each time you connect, so only people who choose it are affected and nobody is asked to agree again.</li>
 <li>v1.0 → v1.1, v1.2 …: any further changes; communicated via email + in-app prompt.</li>
 </ul>
 
