@@ -202,6 +202,7 @@
 <li><strong>Messages from a clinic in the app.</strong> If you opened a document from a clinic, that clinic appears as a chat in your Kindred app (marked “Clinic”; only the clinic sends there). It shows that clinic’s documents and follow-ups, and short ready-made greetings it may send: a festival greeting at most once a week, a notice that it is closed on a day, and a birthday wish on the date of birth its staff saved. These come only in the app, never on WhatsApp or SMS, and hold no health details.</li>
 <li>When you open the link and add the document, it becomes a record of the person you choose, marked with the clinic’s name, and the follow-up becomes a check-up reminder for that person.</li>
 <li>Check-up reminders that you or a clinic set: what, for whom, when, which clinic, and when Kindred first reminded you.</li>
+<li>Blood test reminders: which test Kindred reminded you to repeat, the date of the result it was about, how many reminders went and when, and whether you stopped them. Never the result itself.</li>
 <li>For clinic staff who sign in to Kindred for clinics (the Kindred Clinic app or its web page): name, the username Kindred gave them, their password in a scrambled form that cannot be turned back (scrypt), the key of their authenticator app (encrypted), when they signed in and how many wrong tries in a row, and what they sent (when, the follow-up, and the last 4 digits of the number while the link is open). The clinic’s usual visit fee, if it enters one, is the clinic’s business data, used only for its own totals.</li>
 </ul>
 <p><strong>Doctor visits</strong></p>
@@ -292,6 +293,10 @@
 <tr>
 <td>Check-up reminders</td>
 <td>To tell you, and the others who look after that person, when a check-up is due.</td>
+</tr>
+<tr>
+<td>Blood test reminders</td>
+<td>To tell you, and the others who look after that person, that a blood test with an out-of-range result is due again. Kindred works out the date with a fixed table, not with AI. At most 3 reminders, a week apart, until a newer result; “Stop reminding” ends them. This is a reminder, not medical advice.</td>
 </tr>
 <tr>
 <td>Doctor visits</td>
@@ -412,6 +417,10 @@
 <tr>
 <td>Check-up reminders</td>
 <td>Until you mark one Done (a repeating one moves to its next date), delete it, or the person is deleted.</td>
+</tr>
+<tr>
+<td>Blood test reminders</td>
+<td>Until the person is deleted.</td>
 </tr>
 <tr>
 <td>Doctor visits</td>
@@ -594,7 +603,7 @@
 <p><strong>Voice notes.</strong> A voice note you send to the Kindred number is a question too, only if you turned AI reading on. Kindred downloads it from WhatsApp and sends the recording, as it is, to an AI model (today Google’s Gemini, reached through OpenRouter, on a route that promises not to keep or train on it) that writes down the words. Names in a recording cannot be removed first, as they are from typed questions. Kindred then deletes the recording at once: it is never stored or logged. The words written down are your question, kept like a typed one, and the reply starts with “You said: …” so you can see if Kindred heard you wrong.</p>
 </li>
 <li>
-<p><strong>Reminders and the Sunday summary on WhatsApp.</strong> On for every linked number, because each reminder is one you set; turn off <strong>Send reminders on WhatsApp</strong> in Profile, or send <strong>STOP</strong>, at any time. Each check reminder also comes on WhatsApp, with the person’s first name and the check (“Krishan · time for Morning BP”), and on Sunday afternoon the week’s summary: one line per person: what is new, such as how many BP readings were high, how many reports came, or an open doctor visit; or, in a quiet week, how many of their latest results are outside normal and the month they were last tested. It can also say which day of a Soft challenge you are on, or that someone in your challenge finished. Names, checks, counts and the names of flagged results only, never a reading or test value. It comes every Sunday. Kindred sends them as a WhatsApp template approved by Meta, or as a normal message if you wrote to Kindred in the last 24 hours, with an <strong>Open in Kindred</strong> button.</p>
+<p><strong>Reminders and the Sunday summary on WhatsApp.</strong> On for every linked number; turn off <strong>Send reminders on WhatsApp</strong> in Profile, or send <strong>STOP</strong>, at any time. Each check reminder also comes on WhatsApp, with the person’s first name and the check (“Krishan · time for Morning BP”). When a blood test that was out of range is due again, a message names the person (first name), the test and the date it was last done, never the value. On Sunday afternoon the week’s summary: one line per person: what is new, such as how many BP readings were high, how many reports came, or an open doctor visit; or, in a quiet week, how many of their latest results are outside normal and the month they were last tested. It can also say which day of a Soft challenge you are on, or that someone in your challenge finished. Names, checks, counts and the names of flagged results only, never a reading or test value. It comes every Sunday. Kindred sends them as a WhatsApp template approved by Meta, or as a normal message if you wrote to Kindred in the last 24 hours, with an <strong>Open in Kindred</strong> button.</p>
 </li>
 <li>
 <p><strong>Consent first.</strong> Kindred files a report you send on WhatsApp only after you have agreed to this notice; until then it replies with a link to agree first. With AI reading off, a report you send is filed but not read, and the reply says so.</p>
