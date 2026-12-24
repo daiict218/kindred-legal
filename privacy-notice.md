@@ -1,6 +1,6 @@
 # Kindred — Privacy Notice
 
-**Status:** v1.1 · _Kindred is published on Google Play by Forge Consultancy._ **Last updated:** 2026-12-23
+**Status:** v1.1 · _Kindred is published on Google Play by Forge Consultancy._ **Last updated:** 2026-12-24
 
 * * *
 
@@ -61,7 +61,10 @@ We only collect data we actually need to run the app. Today, that means:
 
 **Activities you log**
 
--   Activities you tell Ask Kindred a person did (for example a run, a walk, yoga, a gym workout), each as its own entry: what it was, when, and, if you said them, how long, how far and a few words about it (for example "felt easy").
+-   Activities you tell Ask Kindred a person did (for example a run, a walk, yoga, a gym workout), each as its own entry: what it was, when, and, if you said them, how long, how far and a few words about it (for example "felt easy"). Only the people who look after that person see these.
+-   Runs you log yourself for the **Activity** tab: the distance, the time taken and the day. **Everyone who uses Kindred can see them**, with your first name, and like them. The app says so on the page where you log a run, and Ask Kindred or a connected AI app asks you before your first one.
+-   When you finish a level of a Soft challenge in the app (version 1.0.39 or later), that also shows in Activity, with your first name and the level. The app says so on the last day, before you check in. Runs and levels from before this stay private.
+-   Your likes: who liked which entry. Others see only how many likes an entry has.
 -   Who logged them and when. Only the caregiver who logged an entry can delete it (ask Kindred to remove it).
 
 **Soft challenges, if you join them**
@@ -140,6 +143,7 @@ We only collect data we actually need to run the app. Today, that means:
 | Symptoms | To keep a diary of how a person felt for the next doctor visit (it is shown in the visit brief) and to answer questions about it in Ask Kindred. When chest pain or breathlessness is logged, the app shows a fixed message to call 112 or go to a hospital: a set rule, not a diagnosis. |
 | Soft challenges | To run the challenge you joined: count your days and points, remind you to check in, and show the leaderboard to the people in your challenge (first name, level, days and points only). If you use **WhatsApp** or **Instagram** after a check-in, Kindred makes a picture with your first name, your day or medal and the habits, and your own join link; your phone hands it to that app, and you choose who sees it. Anyone with the link sees your first name before joining; people who join by it see you and each other on the leaderboard, not the people you invited by name. Ask Kindred can read your own progress to answer you; others on your leaderboard go to the AI without names. |
 | Activities | To keep a history of what a person did for their health, so Ask Kindred can answer questions such as "when did I run this month?" or "how much yoga this week?". |
+| Activity tab | To show everyone on Kindred the runs people log there and the Soft levels they finish, by first name, with likes, so people encourage each other. Never health records, readings or reports. |
 | Documents from a clinic | To deliver a document your clinic sent you, and to set the follow-up it asked for. |
 | Check-up reminders | To tell you, and the others who look after that person, when a check-up is due. |
 | Blood test reminders | To tell you that a blood test with an out-of-range result is due again: your own, and those of the people you look after. Kindred works out the date with a fixed table, not with AI. One message a week at most lists them all, inside the app; the phone notification shows first names only. Each test at most 3 times, until a newer result. This is a reminder, not medical advice. |
@@ -179,6 +183,7 @@ You can withdraw consent at any time — see [Your rights](#your-rights). Withdr
 | Patient records you uploaded | Until you delete the record, or delete your account. A deleted record is hidden at once and erased 24 hours later, file first (you or another caregiver of that person can undo until then). Deleting a person hides and then erases all of their records the same way. |
 | Vital readings you logged | Until the person they belong to is deleted, or you delete your account (if no one else looks after that person). Erased 24 hours after the request, like records. |
 | Symptoms you logged | Until you delete the entry (erased at once), the person they belong to is deleted, or you delete your account (if no one else looks after that person). Erased like vital readings. |
+| Activity tab | A run: until you remove it (tap it in **My runs**), which erases it at once with its likes, or delete your account. A finished level: until you leave the challenge or delete your account. |
 | Soft challenges | Until you leave the challenge (erased at once) or delete your account. An invite number: until the link is used or expires. Your join link: until you choose **Stop my invite link** in Challenges (you can also remove the people who joined by it) or leave. The picture is replaced in the app's own cache and never sent to Kindred. |
 | Caregiver invites and acceptance records | Until you remove the caregiver, or delete your account. Consent attestations linked to these events are retained for 3 years after the share ends, as a privacy / DPDPA audit trail. |
 | AI readings, the test results taken from them, and the report's text without names | As long as the record they came from. Deleting the record deletes them. The text of a note on GitHub: until the note is deleted there, or you disconnect GitHub. |
@@ -320,7 +325,7 @@ When a report is uploaded (in the app, on the web or on WhatsApp) and you have s
 ### Other AI apps you connect {#ai-apps}
 
 -   **Only if you connect it.** You can add Kindred to another AI app you use, such as Claude or ChatGPT. That app sends you to a Kindred page, where you sign in and tap **Allow**. The page names the app and the website it returns to. Nothing is shared before you tap **Allow**.
--   **What that app can do.** It can read your family's reports (their text without names, and their results), home readings, symptoms, activities and reminders, to answer your questions there. It can only read: it cannot save, change, delete or send anything in Kindred. It sees people as "Mother", "Father" and so on, never their names. People who keep AI reading off for their own records are not read.
+-   **What that app can do.** It can read your family's reports (their text without names, and their results), home readings, symptoms, activities and reminders, to answer your questions there. The one thing it can save is a run you tell it about; that run shows in the **Activity** tab to everyone on Kindred, and it asks you before your first one. Apps you connected before 24 December 2026 cannot do this unless you connect them again. It cannot save anything else, and it cannot change, delete or send anything in Kindred. It sees people as "Mother", "Father" and so on, never their names. People who keep AI reading off for their own records are not read.
 -   **Who decides what happens next.** What you read in that app is then held by the company that runs it, under its own privacy policy, not this notice. Kindred does not control what it keeps. Connect only an app you trust with your family's health information.
 -   **Stopping it.** **Sign out everywhere** in Profile, or turning AI reading off, stops the app at once. The connection also ends by itself after 30 days; the app must ask you again.
 -   **Turning it on needs AI reading.** The connection works only while AI reading is on for your account.
@@ -475,4 +480,5 @@ To keep the notice honest and avoid commitments Kindred can’t yet keep:
 -   v1.1, edit _(2026-12-23, blood test reminders)_: one message a week for everyone you look after, in place of one per person (§2, §3, §6, §13); it is a message in your own chat and shows the last result there, never in the notification or on WhatsApp; "Stop reminding" is gone, each test is reminded 3 times at most. Same data, same people, same purpose, so nobody is asked to agree again.
 -   v1.1, edit _(2026-12-23, clinic sign-in)_: clinic staff sign in with the username and password Kindred gave them, with no authenticator code for now, and stay signed in until 1 year after the last use (§2). Kindred keeps no new data, and nothing changes for families, so nobody is asked to agree again.
 -   v1.1, edit _(2026-12-23, files a clinic sent)_: in the Kindred Clinic app, a clinic can open the prescriptions and reports it sent, until they expire, also after the patient has added them to Kindred (§2, §6, §7). They are the clinic’s own documents, which it already had. It sees nothing else of the patient’s, and deleting the document in Kindred ends it, so nobody is asked to agree again.
+-   v1.1, edit _(2026-12-24, Activity tab)_: a timeline of runs and finished Soft levels that everyone on Kindred sees by first name, with likes (§2, §3, §6, #ai-apps); a connected AI app can log your run there. No health records. It holds only what a person logs or finishes after the app has told them who sees it; everything from before stays private, so nobody is asked to agree again.
 -   v1.0 → v1.1, v1.2 …: any further changes; communicated via email + in-app prompt.
